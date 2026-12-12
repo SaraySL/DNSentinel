@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Registros y capturas (pueden tener datos de tu red)
+*.jsonl
+*.log
+*.pcap
